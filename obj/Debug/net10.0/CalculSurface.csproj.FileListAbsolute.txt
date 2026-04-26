@@ -1,0 +1,14 @@
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.AssemblyInfoInputs.cache
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.AssemblyInfo.cs
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.csproj.CoreCompileInputs.cache
+C:\workspace\CalculSurface\bin\Debug\net10.0\CalculSurface.exe
+C:\workspace\CalculSurface\bin\Debug\net10.0\CalculSurface.deps.json
+C:\workspace\CalculSurface\bin\Debug\net10.0\CalculSurface.runtimeconfig.json
+C:\workspace\CalculSurface\bin\Debug\net10.0\CalculSurface.dll
+C:\workspace\CalculSurface\bin\Debug\net10.0\CalculSurface.pdb
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.dll
+C:\workspace\CalculSurface\obj\Debug\net10.0\refint\CalculSurface.dll
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.pdb
+C:\workspace\CalculSurface\obj\Debug\net10.0\CalculSurface.genruntimeconfig.cache
+C:\workspace\CalculSurface\obj\Debug\net10.0\ref\CalculSurface.dll

@@ -1,0 +1,14 @@
+C:\workspace\CalculNombreOrange\bin\Debug\net10.0\CalculNombreOrange.exe
+C:\workspace\CalculNombreOrange\bin\Debug\net10.0\CalculNombreOrange.deps.json
+C:\workspace\CalculNombreOrange\bin\Debug\net10.0\CalculNombreOrange.runtimeconfig.json
+C:\workspace\CalculNombreOrange\bin\Debug\net10.0\CalculNombreOrange.dll
+C:\workspace\CalculNombreOrange\bin\Debug\net10.0\CalculNombreOrange.pdb
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.AssemblyInfoInputs.cache
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.AssemblyInfo.cs
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.csproj.CoreCompileInputs.cache
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.dll
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\refint\CalculNombreOrange.dll
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.pdb
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\CalculNombreOrange.genruntimeconfig.cache
+C:\workspace\CalculNombreOrange\obj\Debug\net10.0\ref\CalculNombreOrange.dll
